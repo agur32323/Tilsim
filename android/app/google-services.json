@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "699922962016",
+    "project_id": "fisilti-bf2cb",
+    "storage_bucket": "fisilti-bf2cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699922962016:android:b9a84a3c088d79ba4a9505",
+        "android_client_info": {
+          "package_name": "com.example.fisilti"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsELpA06TgMZB-pOEZbJL941GHwJ0f8l8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
